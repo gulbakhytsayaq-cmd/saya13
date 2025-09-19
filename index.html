@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: grid;
+        place-content: center;
+        place-items: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 0;
+        background-color: white;
+      }
+      .container {
+        width: 1350px;
+        height: 1500px;
+        display: grid;
+        background-color: rgb(255, 255, 239);
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: repeat(12, 1fr);
+        gap: 15px;
+        margin-top: 60px;
+      }
+      .box-1 {
+        background-color: white;
+        display: grid;
+        grid-column: 1/2;
+        grid-row: 1/4;
+        border-radius: 20px;
+      }
+      .box-2 {
+        background-color: white;
+        display: grid;
+        grid-column: 2/3;
+        grid-row: 1/5;
+        border-radius: 20px;
+      }
+      .box-3 {
+        background-color: white;
+        display: grid;
+        grid-column: 3/4;
+        grid-row: 1/5;
+        border-radius: 20px;
+      }
+      .box-4 {
+        background-color: white;
+        display: grid;
+        grid-column: 4/5;
+        grid-row: 1/4;
+        border-radius: 20px;
+      }
+      .box-5 {
+        background-color: white;
+        display: grid;
+        grid-column: 5/6;
+        grid-row: 1/6;
+        border-radius: 20px;
+      }
+      .box-6 {
+        background-color: white;
+        grid-column: 4/5;
+        grid-row: 4/6;
+        border-radius: 20px;
+      }
+      .box-7 {
+        background-color: white;
+        grid-column: 1/2;
+        grid-row: 4/6;
+        border-radius: 20px;
+      }
+      .box-8 {
+        background-color: white;
+        grid-column: 2/3;
+        grid-row: 5/9;
+        border-radius: 20px;
+      }
+      .box-9 {
+        background-color: white;
+        grid-column: 3/4;
+        grid-row: 5/8;
+        border-radius: 20px;
+      }
+      .box-10 {
+        background-color: white;
+        grid-column: 4/5;
+        grid-row: 6/10;
+        border-radius: 20px;
+      }
+      .box-11 {
+        background-color: white;
+        grid-column: 5/6;
+        grid-row: 6/9;
+        border-radius: 20px;
+      }
+      .box-12 {
+        background-color: white;
+        grid-column: 1/2;
+        grid-row: 6/8;
+        border-radius: 20px;
+      }
+      .box-13 {
+        background-color: white;
+        grid-column: 1/2;
+        grid-row: 8/10;
+        border-radius: 20px;
+      }
+      .box-14 {
+        background-color: white;
+        grid-column: 1/2;
+        grid-row: 10/13;
+        border-radius: 20px;
+      }
+      .box-15 {
+        background-color: white;
+        grid-column: 3/4;
+        grid-row: 8/11;
+        border-radius: 20px;
+      }
+      .box-16 {
+        background-color: white;
+        grid-column: 2/3;
+        grid-row: 9/13;
+      }
+      .box-17 {
+        background-color: white;
+        grid-column: 5/6;
+        grid-row: 9/13;
+        border-radius: 20px;
+      }
+      .box-18 {
+        background-color: white;
+        grid-row: 10/12;
+        grid-column: 4/5;
+        border-radius: 20px;
+      }
+      .box-19 {
+        background-color: white;
+        grid-row: 11/13;
+        grid-column: 3/4;
+        border-radius: 20px;
+      }
+      .box-20 {
+        background-color: white;
+        grid-column: 4/5;
+        grid-row: 12/13;
+        border-radius: 20px;
+      }
+      .box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        border-radius: 10px;
+        position: relative;
+      }
+      .box:hover button {
+        opacity: 1;
+      }
+      .pin {
+        top: 10px;
+        left: 2px;
+        position: absolute;
+        position: fixed;
+        display: flex;
+        flex-direction: column;
+      }
+      .settings {
+        position: absolute;
+        position: fixed;
+        top: 20px;
+      }
+      .first {
+        width: 1350px;
+        height: 30px;
+        border-radius: 10px;
+      }
+      button {
+        opacity: 0;
+        position: absolute;
+        width: 100px;
+        height: 30px;
+        background-color: rgb(255, 0, 64);
+        border: none;
+        border-radius: 10px;
+        margin-left: 150px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="line"></div>
+    <div class="pin">
+      <img src="pinters.jpg" height="60px" width="60px" />
+      <img src="home.jpeg" height="60px" width="60px" />
+      <img src="plus.jpg" height="60px" width="60px" />
+      <img src="bell.jpg" height="60px" width="60px" />
+    </div>
+    <div class="settings">
+      <input class="first" type="text" id="search" value="Search" />
+    </div>
+
+    <div class="container">
+      <div class="box box-1">
+        <img src="v2.jpeg" />
+        <button>Save</button>
+      </div>
+      <div class="box box-2">
+        <img src="sawaka.jpeg" />
+        <button>Save</button>
+      </div>
+      <div class="box box-3">
+        <img src="47jk.jpeg" />
+        <button>Save</button>
+      </div>
+      <div class="box box-4">
+        <img src="f1.jpeg" />
+        <button>Save</button>
+      </div>
+      <div class="box box-5">
+        <img src="jk2.jpeg" />
+        <button>Save</button>
+      </div>
+      <div class="box box-6">
+        <img src="thv.jpeg" />
+        <button style="margin-top: -215px">Save</button>
+      </div>
+      <div class="box box-7">
+        <img src="Decorate and personalize laptops, water bottles….jpeg" />
+        <button style="margin-top: -210px">Save</button>
+      </div>
+      <div class="box box-8">
+        <img src="anime.jpeg" />
+        <button style="margin-top: -443px">Save</button>
+      </div>
+      <div class="box box-9">
+        <img src="v.jpeg" />
+        <button style="margin-top: -325px">Save</button>
+      </div>
+      <div class="box box-10">
+        <img src="bag.jpeg" />
+        <button style="margin-top: -445px">Save</button>
+      </div>
+      <div class="box box-11">
+        <img src="lisaandros.jpeg" />
+        <button style="margin-top: -327px">Save</button>
+      </div>
+      <div class="box box-12">
+        <img src="jongook.jpeg" />
+        <button style="margin-top: -213px">Save</button>
+      </div>
+      <div class="box box-13">
+        <img src="dance.jpeg" />
+        <button style="margin-top: -215px">Save</button>
+      </div>
+      <div class="box box-14">
+        <img src="jk.jpeg" />
+        <button style="margin-top: -470px">Save</button>
+      </div>
+      <div class="box box-15">
+        <img src="centella.jpeg" />
+        <button style="margin-top: -330px">Save</button>
+      </div>
+      <div class="box box-16">
+        <img src="Cre_ lalisalocks.jpeg" />
+        <button style="margin-top: -582px">Save</button>
+      </div>
+      <div class="box box-17">
+        <img src="flowers.jpeg" />
+        <button style="margin-top: -582px">Save</button>
+      </div>
+      <div class="box box-18">
+        <img src="study.jpeg" />
+        <button style="margin-top: -215px">Save</button>
+      </div>
+      <div class="box box-19">
+        <img src="blackpink rosé elegant in sulwhasoo event.jpeg" />
+        <button style="margin-top: -355px">Save</button>
+      </div>
+      <div class="box box-20">
+        <img src="e3d6031c-d071-44db-b391-8309f0ea6c01.jpeg" />
+        <button style="margin-top: -240px">Save</button>
+      </div>
+    </div>
+  </body>
+</html>
